@@ -1,0 +1,18 @@
+.foot b {
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+}
+
+.foot h4 {
+    box-shadow: #646cff;
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+}
+
+.foot h4 :hover {
+    color: rgb(0, 224, 231);
+    border-color: #646cff;
+
+}
